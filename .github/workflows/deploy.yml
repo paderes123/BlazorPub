@@ -6,7 +6,7 @@ jobs:
   deploy-to-github-pages:
     runs-on: ubuntu-latest
     steps:
-      # Checkout the code
+      # Checkout the codec
       - uses: actions/checkout@v4
       # Set up .NET SDK
       - name: Setup .NET SDK
